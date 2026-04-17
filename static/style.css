@@ -1,0 +1,191 @@
+/* GLOBAL */
+body {
+    margin: 0;
+    font-family: 'Poppins', Arial, sans-serif;
+    transition: 0.4s ease;
+    overflow-x: hidden;
+    background: linear-gradient(135deg, #0f172a, #1e293b);
+    color: white;
+}
+
+/* LIGHT MODE */
+body.light {
+    background: linear-gradient(135deg, #e2e8f0, #f8fafc);
+    color: #111;
+}
+
+/* TOP BAR */
+.top-bar {
+    position: fixed;
+    top: 15px;
+    right: 20px;
+    z-index: 10;
+}
+
+.toggle-btn {
+    padding: 8px 14px;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    background: linear-gradient(45deg, #4f46e5, #6366f1);
+    color: white;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.toggle-btn:hover {
+    transform: scale(1.05);
+}
+
+/* FLOATING BACKGROUND */
+.floating-bg {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    z-index: -1;
+}
+
+.ticker {
+    position: absolute;
+    white-space: nowrap;
+    font-size: 20px;
+    opacity: 0.06;
+    animation: move 25s linear infinite;
+    font-weight: bold;
+}
+
+@keyframes move {
+    from { transform: translateX(100%); }
+    to { transform: translateX(-100%); }
+}
+
+/* MAIN CONTAINER */
+.container {
+    width: 90%;
+    max-width: 700px;
+    margin: 100px auto;
+    padding: 30px;
+    background: rgba(255,255,255,0.06);
+    backdrop-filter: blur(14px);
+    border-radius: 20px;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.4);
+    animation: fadeIn 0.8s ease;
+}
+
+@keyframes fadeIn {
+    from {opacity: 0; transform: translateY(20px);}
+    to {opacity: 1; transform: translateY(0);}
+}
+
+/* TITLE */
+h1 {
+    text-align: center;
+    margin-bottom: 20px;
+    font-weight: 600;
+}
+
+/* TEXTAREA */
+textarea {
+    width: 100%;
+    height: 160px;
+    border-radius: 12px;
+    border: none;
+    padding: 12px;
+    background: rgba(255,255,255,0.12);
+    color: inherit;
+    font-size: 14px;
+    outline: none;
+    transition: 0.3s;
+}
+
+textarea:focus {
+    background: rgba(255,255,255,0.18);
+}
+
+/* BUTTONS */
+.buttons {
+    display: flex;
+    gap: 12px;
+    margin-top: 15px;
+}
+
+.btn {
+    flex: 1;
+    padding: 12px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.primary {
+    background: linear-gradient(45deg, #4f46e5, #6366f1);
+    color: white;
+}
+
+.primary:hover {
+    transform: scale(1.05);
+    box-shadow: 0 5px 20px rgba(79,70,229,0.5);
+}
+
+.secondary {
+    background: #475569;
+    color: white;
+}
+
+.secondary:hover {
+    background: #64748b;
+}
+
+/* REMOVE SAMPLE NEWS COMPLETELY */
+.samples {
+    display: none;
+}
+
+/* RESULT BOX */
+.result-box {
+    margin-top: 25px;
+    padding: 18px;
+    border-radius: 12px;
+    font-size: 18px;
+    font-weight: 500;
+    animation: fadeIn 0.5s ease;
+}
+
+/* PROGRESS BAR */
+.bar {
+    width: 100%;
+    height: 10px;
+    background: rgba(255,255,255,0.2);
+    border-radius: 10px;
+    margin-top: 12px;
+    overflow: hidden;
+}
+
+.fill {
+    height: 100%;
+    width: 0%;
+    background: linear-gradient(90deg, #4f46e5, #22c55e);
+    transition: width 1.2s ease;
+}
+
+/* RESULT TYPES */
+.fake {
+    border-left: 5px solid #ef4444;
+    background: rgba(239,68,68,0.1);
+}
+
+.real {
+    border-left: 5px solid #22c55e;
+    background: rgba(34,197,94,0.1);
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    margin-top: 15px;
+    font-size: 12px;
+    opacity: 0.7;
+}
